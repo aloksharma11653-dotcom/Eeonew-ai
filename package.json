@@ -2,7 +2,7 @@
   "name": "neonew-ai",
   "version": "1.0.0",
   "description": "NeoNew AI Chat App",
-  "engines": {
+  "engines": { "node": "26.x" }
     "node": "18.x"
   }
 }
